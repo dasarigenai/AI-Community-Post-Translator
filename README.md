@@ -58,14 +58,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
----
 
-## 📸 Screenshot
+## Live Demo
 
-(Add a screenshot of the running application here.)
-
----
-
-## ⚠️ Note
-
-Machine translation is not perfect. Important posts should be reviewed by a human before publishing.
+Try the application here: [AI Community Post Translator](https://ai-community-post-translator-i4vrm5jmamtm7zf987mrkq.streamlit.app/)
